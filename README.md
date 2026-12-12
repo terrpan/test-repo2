@@ -19,3 +19,5 @@ make scan   # trivy fs, fails on HIGH or CRITICAL
 ```
 
 Container image: `docker build -t test-repo2 .`
+
+<!-- qa dispatch-binding 78e1ee3 -->
